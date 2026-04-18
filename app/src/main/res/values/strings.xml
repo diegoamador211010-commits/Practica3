@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values/strings.xml — Español (idioma por defecto) -->
+<resources>
+    <string name="app_name">Clases de Menús</string>
+    <string name="home">Inicio</string>
+    <string name="favorites">Favoritos</string>
+    <string name="email">Correo</string>
+    <string name="profile">Perfil</string>
+    <string name="ubication">Ubicación</string>
+    <string name="share">Compartir</string>
+    <string name="change_language">Cambiar idioma</string>
+    <string name="open_browser">Abrir navegador</string>
+    <string name="make_call">Llamar</string>
+    <string name="extra_screen">Pantalla extra</string>
+    <string name="extra_title">Pantalla Extra</string>
+
+    <!-- Selector de idioma -->
+    <string name="language_dialog_title">Selecciona un idioma</string>
+    <string name="lang_english">Inglés</string>
+    <string name="lang_russian">Ruso</string>
+    <string name="lang_spanish">Español</string>
+</resources>

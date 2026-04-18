@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values-en/strings.xml — English -->
+<resources>
+    <string name="app_name">Menu Classes</string>
+    <string name="home">Home</string>
+    <string name="favorites">Favorites</string>
+    <string name="email">Email</string>
+    <string name="profile">Profile</string>
+    <string name="ubication">Location</string>
+    <string name="share">Share</string>
+    <string name="change_language">Change language</string>
+    <string name="open_browser">Open browser</string>
+    <string name="make_call">Call</string>
+    <string name="extra_screen">Extra screen</string>
+    <string name="extra_title">Extra Screen</string>
+
+    <!-- Language selector -->
+    <string name="language_dialog_title">Select a language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_russian">Russian</string>
+    <string name="lang_spanish">Spanish</string>
+</resources>

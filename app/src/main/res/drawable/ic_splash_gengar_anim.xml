@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+
+    <aapt:attr name="android:drawable">
+        <vector
+            android:width="108dp"
+            android:height="108dp"
+            android:viewportWidth="108"
+            android:viewportHeight="108">
+
+            <group
+                android:name="root"
+                android:pivotX="54"
+                android:pivotY="54"
+                android:scaleX="1"
+                android:scaleY="1">
+
+                <!-- Cuerpo de Gengar -->
+                <path
+                    android:name="body"
+                    android:fillColor="#7B2D8B"
+                    android:pathData="
+                    M54,14
+                    C35,14 20,28 20,46
+                    C20,52 22,58 26,63
+                    L18,80
+                    L32,72
+                    C38,76 46,78 54,78
+                    C72,78 88,64 88,46
+                    C88,28 73,14 54,14Z"
+                    android:alpha="0.95"/>
+
+                <!-- Ojos (blancos) -->
+                <path
+                    android:fillColor="#FFFFFF"
+                    android:pathData="M35,42a7,8 0 1,0 14,0a7,8 0 1,0 -14,0"/>
+                <path
+                    android:fillColor="#FFFFFF"
+                    android:pathData="M59,42a7,8 0 1,0 14,0a7,8 0 1,0 -14,0"/>
+
+                <!-- Pupilas (rojas) -->
+                <path
+                    android:fillColor="#FF1744"
+                    android:pathData="M41,44a3,3 0 1,0 6,0a3,3 0 1,0 -6,0"/>
+                <path
+                    android:fillColor="#FF1744"
+                    android:pathData="M65,44a3,3 0 1,0 6,0a3,3 0 1,0 -6,0"/>
+
+                <!-- Sonrisa -->
+                <path
+                    android:strokeColor="#FFFFFF"
+                    android:strokeWidth="2.5"
+                    android:fillColor="#00000000"
+                    android:strokeLineCap="round"
+                    android:pathData="M42,60 Q54,70 66,60"/>
+
+                <!-- Lengua -->
+                <path
+                    android:fillColor="#FF69B4"
+                    android:pathData="M50,64 Q54,74 58,64 Q54,68 50,64Z"/>
+
+                <!-- Orejas / picos superiores -->
+                <path
+                    android:fillColor="#6A1B8A"
+                    android:pathData="M30,30 L20,14 L42,26Z"/>
+                <path
+                    android:fillColor="#6A1B8A"
+                    android:pathData="M78,30 L88,14 L66,26Z"/>
+
+            </group>
+        </vector>
+    </aapt:attr>
+
+    <target android:name="root">
+        <aapt:attr name="android:animation">
+            <set android:ordering="sequentially">
+                <set android:ordering="together">
+                    <objectAnimator
+                        android:propertyName="scaleX"
+                        android:valueFrom="0.6"
+                        android:valueTo="1.0"
+                        android:duration="400"
+                        android:valueType="floatType"
+                        android:interpolator="@android:interpolator/overshoot"/>
+                    <objectAnimator
+                        android:propertyName="scaleY"
+                        android:valueFrom="0.6"
+                        android:valueTo="1.0"
+                        android:duration="400"
+                        android:valueType="floatType"
+                        android:interpolator="@android:interpolator/overshoot"/>
+                </set>
+
+                <set android:ordering="together">
+                    <objectAnimator
+                        android:propertyName="scaleX"
+                        android:valueFrom="1.0"
+                        android:valueTo="1.08"
+                        android:duration="300"
+                        android:valueType="floatType"
+                        android:repeatCount="1"
+                        android:repeatMode="reverse"
+                        android:interpolator="@android:interpolator/fast_out_slow_in"/>
+                    <objectAnimator
+                        android:propertyName="scaleY"
+                        android:valueFrom="1.0"
+                        android:valueTo="1.08"
+                        android:duration="300"
+                        android:valueType="floatType"
+                        android:repeatCount="1"
+                        android:repeatMode="reverse"
+                        android:interpolator="@android:interpolator/fast_out_slow_in"/>
+                </set>
+            </set>
+        </aapt:attr>
+    </target>
+
+</animated-vector>

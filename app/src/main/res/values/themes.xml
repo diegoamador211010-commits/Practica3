@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        Tema principal de la app (sin ActionBar)
+        Se aplica después de que la Splash Screen termina (postSplashScreenTheme)
+    -->
+    <style name="Theme.Clasesdemenus" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!--
+        Tema de la Splash Screen — debe aplicarse en el AndroidManifest
+        sobre la <activity> de MainActivity (no sobre <application>)
+
+        Atributos clave:
+        ─────────────────────────────────────────────────────────────────
+        windowSplashScreenBackground       → Color de fondo (negro abismo)
+        windowSplashScreenAnimatedIcon     → Ícono animado (288×288dp útil)
+        windowSplashScreenIconBackgroundColor → Círculo detrás del ícono
+        windowSplashScreenBrandingImage    → Logo inferior opcional (API 31+)
+        postSplashScreenTheme              → Tema que toma la app al terminar
+        windowSplashScreenAnimationDuration → Duración de la animación (≤1000ms)
+        ─────────────────────────────────────────────────────────────────
+    -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+
+        <!-- Fondo oscuro tipo Gengar -->
+        <item name="windowSplashScreenBackground">@color/abyss_black</item>
+
+        <!--
+            Ícono de la Splash Screen: ahora usando la imagen de Gengar Login.
+        -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/gengarlogin</item>
+
+        <!--
+            Color del círculo que aparece detrás del ícono.
+            Solo visible cuando el ícono NO llena todo el círculo.
+        -->
+        <item name="windowSplashScreenIconBackgroundColor">@color/void_purple</item>
+
+        <!--
+            Duración de la animación del ícono en ms.
+            Máximo recomendado: 1000ms (la API no garantiza más).
+        -->
+        <item name="windowSplashScreenAnimationDuration">1000</item>
+
+        <!--
+            Tema que se aplica automáticamente a la Activity
+            cuando la Splash Screen hace su transición de salida.
+        -->
+        <item name="postSplashScreenTheme">@style/Theme.Clasesdemenus</item>
+
+    </style>
+
+</resources>

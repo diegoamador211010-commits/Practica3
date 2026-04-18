@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values-ru/strings.xml — Русский -->
+<resources>
+    <string name="app_name">Классы меню</string>
+    <string name="home">Главная</string>
+    <string name="favorites">Избранное</string>
+    <string name="email">Почта</string>
+    <string name="profile">Профиль</string>
+    <string name="ubication">Местоположение</string>
+    <string name="share">Поделиться</string>
+    <string name="change_language">Изменить язык</string>
+    <string name="open_browser">Открыть браузер</string>
+    <string name="make_call">Позвонить</string>
+    <string name="extra_screen">Доп. экран</string>
+    <string name="extra_title">Дополнительный экран</string>
+
+    <!-- Выбор языка -->
+    <string name="language_dialog_title">Выберите язык</string>
+    <string name="lang_english">Английский</string>
+    <string name="lang_russian">Русский</string>
+    <string name="lang_spanish">Испанский</string>
+</resources>
